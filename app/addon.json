@@ -1,0 +1,19 @@
+{
+  "api": 2,
+  "settings": [
+    {"key":"profile","type":"select","label":"Opening check","default":"inspect","options":[
+      {"value":"inspect","label":"Signal overview"},
+      {"value":"game","label":"Console · 4K 120 Hz + VRR"},
+      {"value":"film","label":"Film · 4K 24 Hz HDR"},
+      {"value":"pc","label":"PC · 4K 60 Hz or faster, full chroma"}
+    ]},
+    {"key":"side","type":"select","label":"Panel position","default":"right","options":[{"value":"right","label":"Right"},{"value":"left","label":"Left"}]},
+    {"key":"timeout","type":"number","label":"Close after inactivity (seconds)","default":120,"min":30,"max":600,"step":30}
+  ],
+  "actions": [
+    {"id":"inspect","label":"Signal overview"},
+    {"id":"game","label":"Check console"},
+    {"id":"film","label":"Check film"},
+    {"id":"pc","label":"Check PC"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "com.tvweb.addon.hdmi-doctor",
+  "title": "HDMI Doctor",
+  "version": "1.0.0",
+  "vendor": "Bigdazza18",
+  "type": "web",
+  "main": "index.html",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "resolution": "1920x1080",
+  "defaultWindowType": "overlay",
+  "transparent": true,
+  "handlesRelaunch": true,
+  "disableBackHistoryAPI": true,
+  "noSplashOnLaunch": true,
+  "spinnerOnLaunch": false,
+  "requiredACG": []
+}
